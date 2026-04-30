@@ -1,0 +1,39 @@
+# Local backups created by install.sh
+.dotfiles-backup-*/
+
+# Secret/state files (defense-in-depth — nothing here today, but if any
+# config gets added that has tokens, this catches the obvious names)
+*.local
+*.secret
+*.secrets
+*secrets*
+*.env
+*.env.*
+!*.env.example
+.netrc
+.npmrc
+.pypirc
+
+# SSH / GPG / browser
+**/.ssh/
+**/.gnupg/
+**/Mozilla/
+**/Chromium/
+**/google-chrome/
+**/BraveSoftware/
+
+# Caches / lock state we don't want committed
+**/.cache/
+**/__pycache__/
+*.pyc
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Stow itself
+.stow-local-ignore

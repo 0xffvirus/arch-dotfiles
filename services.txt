@@ -1,0 +1,14 @@
+# Services to enable. Format: <scope>:<unit>
+# scope = system | user
+# Lines starting with # and blank lines are ignored.
+# Auto-enabled units (pipewire sockets, nvidia-suspend hooks, getty@, etc.)
+# are deliberately omitted -- their packages enable them via install hooks.
+
+system:bluetooth.service
+system:docker.service
+system:NetworkManager.service
+system:sddm.service
+system:sshd.service
+system:tailscaled.service
+system:systemd-timesyncd.service
+system:fstrim.timer

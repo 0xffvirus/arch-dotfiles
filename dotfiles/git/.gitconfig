@@ -1,0 +1,9 @@
+[user]
+	# TODO: set your git name
+	name = CHANGE_ME
+	# TODO: set your git email
+	email = changeme@example.com
+[credential]
+	helper = store
+[url "https://github.com/"]
+	insteadOf = git@github.com/

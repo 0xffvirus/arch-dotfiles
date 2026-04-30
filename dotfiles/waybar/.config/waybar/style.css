@@ -1,0 +1,118 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font";
+    font-weight: bold;
+    font-size: 16px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(21, 18, 27, 0);
+    color: #f6f7fc;
+}
+
+tooltip {
+    background: #1e1e2e;
+    opacity: 0.8;
+    border-radius: 10px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #11111b;
+}
+
+tooltip label{
+    color: #cdd6f4;
+}
+
+
+#custom-launch_wofi,
+#custom-launch_brave,
+#custom-launch_localsend,
+#custom-launch_thunar,
+#custom-launch_kitty,
+#custom-lock_screen,
+#custom-light_dark,
+#custom-power_btn,
+#custom-power_profile,
+#custom-weather,
+#custom-myhyprv,
+#window,
+#cpu,
+#disk,
+#custom-updates,
+#memory,
+#clock,
+#battery,
+#pulseaudio,
+#network,
+#tray,
+#temperature,
+#workspaces,
+#idle_inhibitor,
+#backlight {
+    background: rgba(21, 18, 27, 0);
+    opacity: 1;
+    padding: 0px 8px;
+    margin: 0px 3px;
+    border: 0px;
+}
+
+#temperature.critical {
+    color: #e92d4d;
+}
+#window {
+    border-radius: 10px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+#custom-launch_firefox, 
+#custom-launch_thunderbird,
+#custom-launch_thunar,
+#custom-launch_wofi,
+#custom-launch_kitty,
+#custom-weather {
+    margin-left: 0px;
+    border-right: 0px;
+    font-size: 24px;
+    margin-right: 20px;
+}
+
+#custom-launch_firefox, 
+#custom-launch_kitty {
+    font-size: 20px;
+}
+
+/* --- Workspaces: pill container like the screenshot --- */
+#workspaces {
+  background: rgba(21, 18, 27, 0.55);   /* the container pill */
+  border-radius: 14px;
+  padding: 4px 6px;
+  margin: 0px 6px;
+}
+
+/* buttons inside the pill */
+#workspaces button {
+  padding: 4px 10px;
+  margin: 2px 3px;
+  border-radius: 10px;
+
+  background: transparent;
+  color: #cdd6f4;
+
+  transition: all 0.15s ease;
+}
+
+/* active workspace (highlighted pill) */
+#workspaces button.active {
+  background: rgba(240, 240, 240, 0.25); /* more like the screenshot */
+  color: #f6f7fc;
+}
+
+/* hover */
+#workspaces button:hover {
+  background: rgba(255, 255, 255, 0.10);
+  color: #f6f7fc;
+}
+
